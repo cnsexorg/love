@@ -1,0 +1,22 @@
+{
+  "name": "爱 · 山有木",
+  "short_name": "爱",
+  "description": "爱之门：初见、暗恋、追求、禁忌、错过与知己。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#a33a2b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
